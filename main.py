@@ -64,3 +64,4 @@ if __name__ == "__main__":
     w = AssetApp()
     w.show()
     sys.exit(app.exec())
+# Готово к добавлению функции экспорта отчетов
